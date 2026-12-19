@@ -1,0 +1,13 @@
+target/
+.env
+*.env
+*.class
+.idea/
+nbproject/private/
+.vscode/
+*.log
+.DS_Store
+*.zip
+*.jar
+entrada/
+desktop.ini
