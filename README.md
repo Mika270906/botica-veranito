@@ -6,7 +6,7 @@ Sistema de escritorio para controlar el stock de una botica y avisar a tiempo cu
 
 ## Por qué lo hice
 
-Una compañera de la universidad y yo desarrollamos este proyecto para una cadena de boticas de Lima que atiende todos los días, con receta médica y de venta libre. En cada local el equipo es pequeño y cada persona tiene una función. El Técnico Farmacéutico atiende en el mostrador, el Químico Farmacéutico controla los medicamentos controlados, las alergias y los productos vencidos, y el Administrador recibe la mercadería y decide los pedidos.
+Desarrollé este proyecto a partir de una botica real que atiende todos los días, con receta médica y de venta libre. El equipo es pequeño y cada persona tiene una función. El Técnico Farmacéutico atiende en el mostrador, el Químico Farmacéutico controla los medicamentos controlados, las alergias y los productos vencidos, y el Administrador recibe la mercadería y decide los pedidos.
 
 Visitamos la botica, observamos cómo trabajan, fuimos como clientes y entrevistamos al administrador. Encontramos un problema claro: **su sistema solo dice si un producto tiene stock o no, pero no avisa cuando se está por acabar ni cuando ya se acabó.**
 
@@ -144,7 +144,7 @@ La clave de la base de datos no está en el código a propósito.
 
 ## Autores
 
-Proyecto desarrollado por Erly y una compañera de la universidad, estudiantes de Ingeniería Empresarial y de Sistemas de la Universidad Científica del Sur.
+Sistema desarrollado por Erly, estudiante de Ingeniería Empresarial y de Sistemas de la Universidad Científica del Sur.
 
 ### Mi rol
 
@@ -156,4 +156,4 @@ Proyecto desarrollado por Erly y una compañera de la universidad, estudiantes d
 - Desarrollo del sistema, con apoyo de IA, y corrección de errores.
 - Contexto del negocio y los procesos AS-IS y TO-BE.
 
-La documentación del proyecto la hicimos entre las dos.
+La documentación del proyecto la hice junto con una compañera de la universidad.
