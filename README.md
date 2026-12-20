@@ -8,13 +8,13 @@ Sistema de escritorio para controlar el stock de una botica y avisar a tiempo cu
 
 Desarrollé este proyecto a partir de una botica real que atiende todos los días, con receta médica y de venta libre. El equipo es pequeño y cada persona tiene una función. El Técnico Farmacéutico atiende en el mostrador, el Químico Farmacéutico controla los medicamentos controlados, las alergias y los productos vencidos, y el Administrador recibe la mercadería y decide los pedidos.
 
-Visitamos la botica, observamos cómo trabajan, fuimos como clientes y entrevistamos al administrador. Encontramos un problema claro: **su sistema solo dice si un producto tiene stock o no, pero no avisa cuando se está por acabar ni cuando ya se acabó.**
+Visitamos la botica, observamos cómo trabajan, fuimos como clientas y entrevistamos al administrador. Encontramos un problema claro: **su sistema solo dice si un producto tiene stock o no, pero no avisa cuando se está por acabar ni cuando ya se acabó.**
 
 Esto causaba tres cosas:
 
 1. **Ventas perdidas.** El faltante se descubría recién cuando el cliente pedía el producto. El personal solo podía decir que no había, y el cliente se iba sin comprar.
 2. **Búsqueda a mano con el cliente esperando.** En una visita vimos a un trabajador preguntarle a un compañero si quedaba un medicamento en el almacén, mientras el cliente esperaba en caja. La respuesta fue "busca, tal vez todavía queda".
-3. **Reposición tarde.** El administrador se enteraba del faltante después de que ocurría. En una visita como cliente pedimos un medicamento y nos dijeron que se había agotado días antes y que recién iban a hacer el pedido.
+3. **Reposición tarde.** El administrador se enteraba del faltante después de que ocurría. En una visita como clientas pedimos un medicamento y nos dijeron que se había agotado días antes y que recién iban a hacer el pedido.
 
 En resumen, sin alertas la información no llegaba a tiempo del mostrador a la administración, y eso generaba ventas perdidas y demoras al reponer.
 
@@ -86,7 +86,7 @@ Usamos **Jost** para los títulos y **Red Hat Text** para el resto. Son fuentes 
 
 - **Cada rol ve solo lo suyo.** El menú y las notificaciones cambian según sea Técnico, Químico o Administrador, para que nadie vea avisos que no puede atender. El técnico recibe stock bajo, vencimientos, mercadería recibida y el resultado de las recetas que derivó. Las ventas controladas le llegan solo al químico, y la reposición solo al administrador.
 - **Las alertas aparecen solas.** El personal no tiene que ir a buscar el stock: el aviso le llega en notificaciones, con un número rojo sobre el ícono de la cuenta.
-- **Autorización rápida en el mostrador.** Para anular una venta, el técnico elige el motivo y el Químico o el Administrador se elige de una lista y confirma con su propio PIN (de 4 a 6 dígitos), sin cerrar sesión. Una venta solo se puede anular el mismo día, para evitar errores y cambios en una caja ya cerrada.
+- **Autorización rápida en el mostrador.** Para anular una venta, el técnico elige el motivo, escoge de una lista al Químico o al Administrador, y esa persona confirma con su propio PIN (de 4 a 6 dígitos), sin cerrar sesión. Una venta solo se puede anular el mismo día, para evitar errores y cambios en una caja ya cerrada.
 - **Mensajes en palabras simples.** Los errores dicen qué pasó y qué hacer, por ejemplo "PIN incorrecto" o "Solo se puede anular el mismo día de la venta".
 - **Pruebas con el usuario real.** Le mostramos el prototipo al administrador de la botica, escuchamos su opinión y aplicamos sus recomendaciones.
 
@@ -148,7 +148,7 @@ Sistema desarrollado por Erly, estudiante de Ingeniería Empresarial y de Sistem
 
 ### Mi rol
 
-- Fui a la botica a entrevistar al administrador, recogí sus frustraciones y lo que necesitaba, y de ahí salieron los requisitos.
+- Fuimos a la botica a observar y entrevistar al administrador. Con lo que recogimos, saqué sus frustraciones y lo que necesitaba, y de ahí salieron los requisitos.
 - Priorización de requisitos y planeamiento del proyecto.
 - Diseño de la experiencia de usuario (UI/UX) y prototipos de baja y alta fidelidad.
 - Diseño de la arquitectura y de las reglas de negocio.
@@ -156,4 +156,4 @@ Sistema desarrollado por Erly, estudiante de Ingeniería Empresarial y de Sistem
 - Desarrollo del sistema, con apoyo de IA, y corrección de errores.
 - Contexto del negocio y los procesos AS-IS y TO-BE.
 
-La documentación del proyecto la hice junto con una compañera de la universidad.
+La documentación del proyecto la hicimos junto con mi compañera Aracely, de la universidad.
